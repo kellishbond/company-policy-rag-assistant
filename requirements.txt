@@ -1,0 +1,11 @@
+# Project dependencies will be listed here.
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+sentence-transformers
+chromadb
+rank-bm25
+pandas
+pytest
+httpx

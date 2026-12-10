@@ -1,0 +1,11 @@
+# Python
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+chroma_db/
